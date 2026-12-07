@@ -56,9 +56,6 @@ export function Navbar() {
         </ul>
 
         <div className="nav__actions">
-          <a className="btn btn-primary nav__cta" href={SITE.getStartedHref}>
-            Get Started
-          </a>
           <button
             type="button"
             className="nav__icon-btn nav__burger"
@@ -82,9 +79,6 @@ export function Navbar() {
             </li>
           ))}
         </ul>
-        <a className="btn btn-primary nav__mobile-cta" href={SITE.getStartedHref} onClick={() => setMobileOpen(false)}>
-          Get Started
-        </a>
       </div>
     </header>
   );

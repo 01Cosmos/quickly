@@ -18,9 +18,6 @@ export function CallToAction() {
           <h2 id="cta-title">Ready to Find the Help You Need?</h2>
           <p>Discover Quickly and make finding local services easier.</p>
         </div>
-        <a className="btn btn-white cta__btn" href={SITE.getStartedHref}>
-          Get Started <ArrowRight className="arrow" size={20} aria-hidden="true" />
-        </a>
       </div>
     </section>
   );
