@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Logo } from './Logo';
 import { NAV_LINKS } from '../data/content';
-import { SITE } from '../config/site';
+// import { SITE } from '../config/site';
 import { useActiveSection, useScrolled } from '../hooks/useScrollEffects';
 import type { SectionId } from '../types';
 import './Navbar.css';
